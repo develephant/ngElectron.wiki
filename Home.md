@@ -1,1 +1,1 @@
-Welcome to the ang-electron wiki!
+Welcome to the ang-electron wiki!  More info coming soon.
