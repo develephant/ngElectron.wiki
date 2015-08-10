@@ -1,1 +1,1 @@
-&copy;2015 C. Byerley - @develephant - develephant.com
+:elephant: &copy;2015 C. Byerley - @develephant - develephant.com

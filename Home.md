@@ -1,1 +1,1 @@
-Welcome to the __angElectron__ wiki!  More info coming soon.
+Welcome to the __ngElectron__ wiki!  More info coming soon.
